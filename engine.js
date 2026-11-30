@@ -314,4 +314,4 @@ export function calculate(input){
  if(plan.miss)sourceSet.add('missingHeir');if(plan.preg)sourceSet.add('fetusHeld');
  const total=rowsOut.reduce((n,x)=>n.add(x.share),f(0)).add(hold);if(total.cmp(1)!==0)throw Error(`Conservation failure: ${total}`);
  return res;
-                                                           }
+}
